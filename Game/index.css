@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.background {
+  background-image: url(./background.png);
+  height: 100vh;
+  width: 100vw;
+  background-position: center;
+  background-size: cover;
+  padding-top: 70px;
+  padding-left: 500px;
+}
+
+.bordertoihachinum {
+  border: 3px solid black;
+  width: 400px;
+  border-radius: 16px;
+  font-size: 60px;
+}
+.hole {
+  background-image: url(./hole.png);
+  background-position: center;
+  background-size: cover;
+  height: 120px;
+  width: 220px;
+  position: relative;
+}
+.mole {
+  background-image: url(./mole.png);
+
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100px;
+  width: 100px;
+  position: absolute;
+  bottom: 20px;
+  left: 50px;
+}
+#nuh {
+  display: flex;
+  width: 700px;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 500px;
+  margin-left: 300px;
+}
+
+.mole:hover {
+  opacity: 1;
+  cursor: url(./cursor.png), auto;
+}
+
+#start-button {
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#repeat-button {
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

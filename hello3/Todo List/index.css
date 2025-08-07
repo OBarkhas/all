@@ -1,0 +1,108 @@
+body {
+  display: flex;
+  justify-content: center;
+  background-color: aliceblue;
+}
+
+.toto:hover {
+  text-decoration: underline;
+}
+
+.container {
+  background-color: orange;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 16px;
+  margin-top: 50px;
+  border-radius: 16px;
+}
+
+#input {
+  width: 280px;
+  height: 38px;
+  padding: 4px;
+  border-radius: 12px;
+  border: 1px solid grey;
+}
+
+#add-todo-button {
+  background-color: orangered;
+  border: none;
+  font-size: 16px;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+#add-todo-button:hover {
+  background-color: blue;
+}
+
+.todo-element {
+  display: flex;
+  justify-content: space-between;
+}
+
+#all:hover {
+  background-color: blue;
+}
+
+#active:hover {
+  background-color: red;
+}
+
+#completed:hover {
+  background-color: yellow;
+}
+
+.gurvanbutton {
+  display: flex;
+  flex-direction: row;
+  width: auto;
+  height: auto;
+  justify-content: flex-start;
+  gap: 10px;
+  border-radius: 16px;
+}
+
+.taskyet {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.laitaihoyr {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.hoyrug {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+.Pineconeug {
+  display: flex;
+  color: blue;
+}
+
+.tsenherchumshig {
+  display: flex;
+}
+
+.delete:hover {
+  background-color: brown;
+}
+
+.taskyet:hover {
+  text-decoration: underline;
+}
+
+.tsenherchumshig:hover {
+  text-decoration: underline;
+}

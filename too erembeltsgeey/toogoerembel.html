@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="number" id="userInput" placeholder="Type a number...">
+    <button onclick="addNumber()">Add</button>
+    <div id="output" style="background-color: bisque;"></div>
+</body>
+<script>
+    const numbers = [];
+    function addNumber() {
+        const input = document.getElementById("userInput");
+        const num = number(input.value);
+        if (input.value.trim() !== "") {
+            numbers.push(num);
+            numbers.sort((a, b) => a - b);
+            document.getElementById("output").innerText = numbers.join(",");
+            input.value = "";
+        }
+    }
+</script>
+
+</html>

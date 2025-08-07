@@ -1,0 +1,15 @@
+.container {
+  background-color: orange;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 16px;
+  margin-top: 50px;
+  border-radius: 16px;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  background-color: aliceblue;
+}
